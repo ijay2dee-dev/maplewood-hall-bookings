@@ -2,4 +2,4 @@ booking_id,client,event,date,room,guests,status
 BK-1001,Northgate Accounting,Staff Training,2027-02-02,Meeting Room 1,18,Confirmed
 BK-1002,Lakeview Running Club,Annual awards,2027-02-04, Hall A,110,Confirmed
 BK-1003,Brightpath Tutoring,Parent evening,2027-02-05,Hall B,65,Pending
-BK-1004,Riverbend Rotary Club,Monthly dinner,2027-02-11,,60,Confirmed
+BK-1004,Riverbend Rotary Club,Monthly dinner,2027-02-11,Hall B,60,Confirmed
